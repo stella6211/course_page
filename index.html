@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <!-- 讓手機正確顯示寬度（做手機版必備） -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 瀏覽器分頁上的標題，可改 -->
+  <title>AI數位行政與職場應用實務班｜婦女再就業自主學習課程</title>
+
+  <style>
+    /* ===== 第一步：設定顏色與字體（想換風格，只改這裡）===== */
+    :root {
+      --green: #1f4d3a;       /* 深綠：標題、按鈕 */
+      --green-light: #e8f1ec; /* 淺綠：區塊背景 */
+      --sand: #f6efe4;        /* 米色：另一種區塊背景 */
+      --text: #2b2b2b;        /* 一般文字 */
+      --accent: #d98a2b;      /* 橘黃：重點色 */
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+      color: var(--text);
+      line-height: 1.8;          /* 行距，中文建議 1.7 以上 */
+      font-size: 17px;
+    }
+
+    /* ===== 第二步：每個區塊共用的版型 ===== */
+    section { padding: 56px 20px; }
+    .container { max-width: 760px; margin: 0 auto; } /* 內容最寬 760px 並置中 */
+    h1, h2 { color: var(--green); line-height: 1.4; }
+    h2 { font-size: 1.6rem; margin: 0 0 16px; }
+    .bg-light { background: var(--green-light); }
+    .bg-sand  { background: var(--sand); }
+
+    /* ===== 按鈕 ===== */
+    .btn {
+      display: inline-block;
+      background: var(--green);
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 999px;      /* 圓角，數字越大越圓 */
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .btn:hover { background: #163829; }
+
+    /* ===== 主視覺 Hero ===== */
+    .hero-img {
+      width: 100%;
+      height: 680px;
+      object-fit: cover;          /* 裁切圖片填滿框 */
+      object-position: top;       /* 只顯示圖片上半部（人物），避開圖上的文字 */
+      display: block;
+    }
+    .hero-text { text-align: center; }
+    .hero-text h1 { font-size: 2rem; margin: 0 0 12px; }
+    .hero-text p { margin: 0 0 24px; }
+
+    /* ===== 課程資訊：兩欄卡片 ===== */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;  /* 兩欄；手機版下面會改成一欄 */
+      gap: 16px;
+    }
+    .card {
+      background: #fff;
+      border-left: 5px solid var(--accent);
+      padding: 16px 20px;
+      border-radius: 8px;
+    }
+    .card b { display: block; color: var(--green); }
+
+    /* ===== 清單 ===== */
+    ul { padding-left: 1.2em; }
+    li { margin-bottom: 6px; }
+
+    footer {
+      background: var(--green);
+      color: #fff;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.9rem;
+    }
+
+    /* ===== 手機版（螢幕寬度 600px 以下時套用）===== */
+    @media (max-width: 600px) {
+      .info-grid { grid-template-columns: 1fr; }
+      .hero-img { height: 260px; }
+      .hero-text h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========== 區塊 1：主視覺 ========== -->
+  <header>
+    <!-- 圖片檔 banner.png 要和這個 index.html 放在同一個資料夾 -->
+    <img class="hero-img" src="banner.png" alt="微笑使用筆電的學員">
+    <section class="hero-text">
+      <div class="container">
+        <h1>AI數位行政與職場應用實務班</h1>
+        <p>從AI文書處理、資料整理到辦公室數位協作，培養行政職場即戰力。</p>
+        <a class="btn" href="#signup">立即報名</a>
+      </div>
+    </section>
+  </header>
+
+  <!-- ========== 區塊 2：課程資訊 ========== -->
+  <section class="bg-light" id="info">
+    <div class="container">
+      <h2>課程資訊</h2>
+      <div class="info-grid">
+        <div class="card"><b>開課日期</b>117年2月～4月（暫定）</div>
+        <div class="card"><b>授課老師</b>蔡靜枝 老師</div>
+        <div class="card"><b>上課地點</b>台北市中正區青島東路7號2樓之1</div>
+        <div class="card"><b>課程對象</b>想重返職場的婦女</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 區塊 3：你會學到什麼 ========== -->
+  <section id="learn">
+    <div class="container">
+      <h2>你會學到什麼</h2>
+      <ul>
+        <li>AI文書處理：用AI協助撰寫、修改公文與信件</li>
+        <li>資料整理：Excel 表格製作與管理</li>
+        <li>辦公室數位協作：雲端共用、線上溝通工具</li>
+        <li>簡報製作：完成可用於面試的作品</li>
+        <li>簡報製作：完成製作一頁式網站</li>
+      </ul>
+      <!-- 上面的內容是我自己擬的範例，請改成你實際的課綱 -->
+    </div>
+  </section>
+
+  <!-- ========== 區塊 4：結訓成果與就業方向 ========== -->
+  <section class="bg-sand" id="result">
+    <div class="container">
+      <h2>結訓成果</h2>
+      <p>AI行政工作流程、Excel管理表、簡報作品</p>
+      <h2>就業方向</h2>
+      <p>行政助理、數位文書人員</p>
+    </div>
+  </section>
+
+  <!-- ========== 區塊 5：上課地點 ========== -->
+  <section id="place">
+    <div class="container">
+      <h2>上課地點</h2>
+      <p>台北市中正區青島東路7號2樓之1</p>
+      <!-- 點擊後在 Google 地圖開啟這個地址 -->
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://www.google.com/maps/search/?api=1&query=台北市中正區青島東路7號2樓之1">查看地圖</a>
+    </div>
+  </section>
+
+  <!-- ========== 區塊 6：報名 ========== -->
+  <section class="bg-light" id="signup" style="text-align:center;">
+    <div class="container">
+      <h2>報名方式</h2>
+      <p>名額有限，歡迎填寫表單，我們會與你聯絡。</p>
+      <!-- 把 # 換成你的 Google 表單網址 -->
+      <a class="btn" href="#">填寫報名表</a>
+      <p style="margin-top:20px;">聯絡電話：02-2896-6606　Email：service@org.tw</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2027 婦女再就業自主學習課程｜主辦單位：中華社會暨健康永續發展促進會
+  </footer>
+
+</body>
+</html>
